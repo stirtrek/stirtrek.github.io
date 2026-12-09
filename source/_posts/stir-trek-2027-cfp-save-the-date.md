@@ -10,7 +10,7 @@ url_image: /images/blog/2027/stir-trek-cfp-save-the-date.png
 
 Built something you're proud of? Untangled a gnarly problem? Learned something the hard way that would save another developer a week? We'd love to hear what you'd share at Stir Trek.
 
-Our **call for speakers runs January 11–29, 2027**. You don't need a finished slide deck to get started. Think of one story, one lesson, and what you'd like people to take back to work with them. First-time speakers are welcome.
+Our **call for speakers runs January 11–29, 2027**. You don't need a finished slide deck to submit a proposal. Think of one story, one lesson, and what you'd like people to take back to work with them. First-time speakers are welcome.
 
 <!-- more -->
 

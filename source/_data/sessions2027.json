@@ -3658,11 +3658,6 @@
       "isTopSpeaker": false,
       "links": [
         {
-          "title": "X (Twitter)",
-          "url": "https://twitter.com/vitaliymatiyash",
-          "linkType": "Twitter"
-        },
-        {
           "title": "LinkedIn",
           "url": "https://www.linkedin.com/in/VitaliyMatiyash/",
           "linkType": "LinkedIn"
@@ -3671,6 +3666,11 @@
           "title": "Blog",
           "url": "http://vitaliymatiyash.com/",
           "linkType": "Blog"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/vitaluha/",
+          "linkType": "Other"
         }
       ],
       "sessions": [

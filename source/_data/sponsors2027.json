@@ -1,1 +1,15 @@
-{"sponsors":{"presenting":[],"platinum":[],"booth":[],"community":[]}}
+{"sponsors":
+    {
+        "presenting":[],
+        "platinum":[],
+        "booth":[
+            {
+                "name": "Runpod",
+                "link": "https://www.runpod.io/",
+                "description": "Runpod is the AI developer cloud. Build, train, fine-tune and deploy AI on one platform, without hyperscaler pricing, lock-in or infrastructure overhead.",
+                "logo": "/images/sponsors/runpod_350x200.jpg"
+            }
+        ],
+        "community":[]
+    }
+}
